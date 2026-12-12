@@ -1,0 +1,12 @@
+function poster(split){document.body.classList.add('print');const plane=location.hash==='#planes',canvas=$('#sheet');const W=split?2360:2320,H=split?(plane?1710:2460):1660;canvas.width=W;canvas.height=H;const c=canvas.getContext('2d');box(c,0,0,W,H,'#0b1622');
+const tag=(s,x,y)=>txt(c,s,x,y,22,aqua,true,true),label=(s,x,y)=>txt(c,s,x,y,27,ink,true),rule=(x,y,xx,yy)=>line(c,x,y,xx,yy,'#2b4251',1.4);
+tag('ORBIT   /   B1      +      RK3568     CORE MODULE',55,49);txt(c,split?(plane?'参考地与电源分区':'四个信号层的实际走线'):'RK3568 核心板   /   独立布局布线',52,118,49,ink,true);
+if(split){txt(c,'KiCad 10   ·   顶视投影   ·   统一比例   /   56 × 54 mm',W-56,113,25,dim,false,false,'right');rule(52,177,W-52,177);let i=0;const name={2:'GND',4:'DDR 1V1  /  LOGIC',5:'1V8',6:'VIN 3V3',7:'CPU  /  GPU',8:'NPU  /  IO 3V3',9:'VDDQ  /  0V9',11:'GND'};
+for(let l of plane?[2,4,5,6,7,8,9,11]:[1,3,10,12]){let col=plane?4:2,x=52+i%col*(plane?569:1142),y=223+Math.floor(i/col)*(plane?676:1105),wi=plane?550:1110,hi=plane?579:1010;
+box(c,x+1,y-13,12,26,colors[l],3);txt(c,`L${l}  ${layers[l]}`,x+30,y,plane?23:30,colors[l],true,true);txt(c,plane?name[l]:D.seg.filter(v=>v[1]===l).length+' 段走线',x+wi-5,y,plane?21:24,dim,false,plane,'right');view(c,x,y+34,wi,hi,0,9,plane?9.41:18.08,{l,pg:true,detail:true,fill:plane,fab:!plane});i++}
+rule(52,H-91,W-52,H-91);txt(c,plane?'实际填充多边形   ·   暗区为反焊盘、隔离区或无铜区。颜色只区分网络，不代表电压或电流。':'隐藏铺铜以便检查信号路径。深色圆环为穿越本层的过孔；内层不显示表贴焊盘。',52,H-46,22,dim);txt(c,'ORBIT B1   /   12 LAYERS   /   NOT FOR FAB',W-55,H-46,22,aqua,false,true,'right');return}
+const stat=(x,s,t)=>{txt(c,s,x,71,44,ink,true,true);txt(c,t,x,124,22,dim)};stat(1245,'213','功能网络');stat(1485,'1,209','贯通过孔');stat(1756,'71 / 71','DDR 端点核对');stat(2050,'0 / 0','违规 / 未连接');rule(52,179,W-52,179);
+tag('01',54,226);label('整板布线',110,226);txt(c,'56 × 54 mm   ·   12 层',286,226,24,dim);let sx=755;for(let l of [1,3,10,12]){box(c,sx,222,23,8,colors[l],4);txt(c,'L'+l+' '+layers[l],sx+32,226,21,colors[l],true,true);sx+=169}
+view(c,52,265,1380,1278,0,9,22.72,{});tag('02',1480,226);label('U1 ↔ U2   /   LPDDR4X',1535,226);txt(c,'4 GB',2264,226,25,dim,true,true,'right');view(c,1477,265,790,579,1.3,-1.2,24.3,{detail:true,g:'ddr'});
+tag('03',1480,923);label('U1 ↔ U3   /   eMMC',1535,923);txt(c,'32 GB',2264,923,25,dim,true,true,'right');view(c,1477,963,790,580,15.2,9.4,34.6,{detail:true,g:'emmc'});
+rule(52,1581,W-52,1581);txt(c,'KiCad 10 板文件回读   ·   顶视叠加   ·   隐藏铺铜   ·   暗色球位未建功能网络',53,1620,22,dim);txt(c,'仅用于布线评审   /   未验证上电、阻抗与时序',W-53,1620,22,'#a3becc',false,false,'right')}

@@ -1,0 +1,28 @@
+** Drc report for cut.kicad_pcb **
+** Created on 2026-12-12T16:52:52 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 2 DRC violations **
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(145.0000 mm, 86.9000 mm): Track [CLKP_A] on In9.Cu, length 0.8485 mm
+[track_dangling]: Track has unconnected end
+    Local override; warning
+    @(145.4500 mm, 96.8500 mm): Track [CLKP_A] on In9.Cu, length 0.2121 mm
+
+** Found 1 unconnected pads **
+[unconnected_items]: Missing connection between items
+    Local override; error
+    @(145.4500 mm, 96.8500 mm): Track [CLKP_A] on In9.Cu, length 0.2121 mm
+    @(145.0000 mm, 86.9000 mm): Track [CLKP_A] on In9.Cu, length 0.8485 mm
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

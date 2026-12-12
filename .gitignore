@@ -1,0 +1,32 @@
+# KiCad local session files, autosaves and exports
+*.kicad_prl
+*.lck
+*.bak
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_pro-bak
+*.kicad_pcb~
+*-backups/
+_autosave-*
+~*
+fp-info-cache
+*.gbr
+*.gbrjob
+*.drl
+*.pos
+*.zip
+# Local build / scratch areas
+/out/
+/build/
+*.exe
+*.dll
+*.pdb
+*.py[cod]
+__pycache__/
+.venv/
+.vscode/
+.idea/
+.env
+.env.*
+.DS_Store
+Thumbs.db

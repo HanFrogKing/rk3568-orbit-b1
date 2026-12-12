@@ -1,0 +1,10 @@
+* text=auto eol=lf
+# Byte stability matters: viewer/index.html embeds the saved board SHA-256.
+hardware/** -text whitespace=cr-at-eol
+reports/** -text whitespace=cr-at-eol
+*.csv -text whitespace=cr-at-eol
+*.png binary
+*.pdf binary
+*.wrl -text whitespace=cr-at-eol
+*.json -text whitespace=cr-at-eol
+*.html -text whitespace=cr-at-eol

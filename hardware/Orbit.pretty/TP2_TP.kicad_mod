@@ -1,0 +1,141 @@
+(footprint "TP2_TP"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "TP2"
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "074e1666-cd85-42ee-9b7d-c491e670ba2d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Probe GND"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e69ef9a9-87b8-43cd-bff8-54698456e16b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "94a8bf3e-36d2-44a9-99c3-42456a767e5c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "513d8efe-fb64-420d-b19e-49451dee03f8")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(sheetname "/")
+	(sheetfile "RK3568_Orbit_B1.kicad_sch")
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.41 -0.41)
+		(end 0.41 -0.41)
+		(stroke
+			(width 0.045)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "e8016e63-09be-4191-8b37-2329cae12678")
+	)
+	(fp_line
+		(start -0.41 0.41)
+		(end -0.41 -0.41)
+		(stroke
+			(width 0.045)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "ed657b02-9fa3-4f8b-a223-ff0c84833aac")
+	)
+	(fp_line
+		(start 0.41 -0.41)
+		(end 0.41 0.41)
+		(stroke
+			(width 0.045)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "9bdfa140-9cea-4b55-96f8-1af3daf9fee4")
+	)
+	(fp_line
+		(start 0.41 0.41)
+		(end -0.41 0.41)
+		(stroke
+			(width 0.045)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "afc2a9d9-5e5e-4455-aec6-3525a92e0fea")
+	)
+	(fp_line
+		(start -0.36 -0.36)
+		(end 0.36 -0.36)
+		(stroke
+			(width 0.045)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c0584777-bb7d-45b6-9a10-e64bc169c1a9")
+	)
+	(fp_line
+		(start -0.36 0.36)
+		(end -0.36 -0.36)
+		(stroke
+			(width 0.045)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "570a818d-e98f-44f1-a24b-8a8e5a40b1c4")
+	)
+	(fp_line
+		(start 0.36 -0.36)
+		(end 0.36 0.36)
+		(stroke
+			(width 0.045)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "8e37a493-5704-44ab-88cb-cfd2f31cd82d")
+	)
+	(fp_line
+		(start 0.36 0.36)
+		(end -0.36 0.36)
+		(stroke
+			(width 0.045)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e3263d48-139b-4375-9340-53990005d8cd")
+	)
+	(pad "1" smd circle
+		(at 0 0)
+		(size 0.72 0.72)
+		(layers "F.Cu" "F.Mask")
+		(uuid "505229c3-3add-4fd1-999e-413ec557bcd8")
+	)
+	(embedded_fonts no)
+)
